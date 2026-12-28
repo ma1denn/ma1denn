@@ -11,12 +11,4 @@ I like understanding how things work, making small tools, and turning ideas into
 
 `Go` · `Git` · `Bash` · `C / C++ (basics)`
 
-### 📚 What I'm learning
-
-`HTTP & REST` · `PostgreSQL` · `Docker` · `Go concurrency`
-
-Algorithms & data structures, one problem at a time.
-
----
-
-> Build small. Learn deeply. Keep shipping.
+I have a soft spot for moe and all things cute. ♡
