@@ -7,7 +7,7 @@ Computer science student at SibSUTIS.
 
 I like understanding how things work, making small tools, and turning ideas into code. Outside programming, I'm interested in drawing and video editing.
 
-### 🧰 What I work with
+### [+] What I work with
 
 `Go` · `Git` · `Bash` · `C / C++ (basics)`
 
